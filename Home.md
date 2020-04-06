@@ -1,0 +1,1 @@
+One day a boy's gone to forest and look at trees. When the boy look at the leafs thinking about future.
